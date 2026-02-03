@@ -3,3 +3,4 @@ dist/
 coverage/
 server_output.txt
 test_output.txt
+.env
