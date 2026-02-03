@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  clickup-mcp:
+    build: .
+    restart: always
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - CLICKUP_ACCESS_TOKEN
+      - CLICKUP_CLIENT_ID
+      - CLICKUP_CLIENT_SECRET
+      - PORT=3000
+    volumes:
+      # Optional: Persist logs
+      - ./logs:/app/logs

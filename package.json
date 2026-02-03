@@ -1,0 +1,46 @@
+{
+  "name": "clickup-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "clickup-mcp": "dist/cli.js"
+  },
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "start:sse": "node dist/sse-server.js",
+    "test": "jest",
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@clickup/rest-client": "^2.11.0",
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "@types/express": "^5.0.6",
+    "@types/yargs": "^17.0.35",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "open": "^8.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.0.9",
+    "@typescript-eslint/eslint-plugin": "^8.53.0",
+    "@typescript-eslint/parser": "^8.53.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "jest": "^30.2.0",
+    "prettier": "^3.8.0",
+    "ts-jest": "^29.4.6"
+  }
+}
